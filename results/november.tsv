@@ -1,0 +1,7 @@
+target	method	MAE	RMSE	within_one_bike_pct
+pickups	base	1.450094	3.195025	66.78
+pickups	tree	1.214469	2.344827	70.27
+returns	base	1.458764	3.192849	66.67
+returns	tree	1.204666	2.346240	68.98
+net	base	1.243329	2.445010	64.90
+net	tree	1.346306	2.660051	63.11
